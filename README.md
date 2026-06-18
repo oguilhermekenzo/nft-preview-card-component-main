@@ -39,7 +39,7 @@ Esta é a minha entrega oficial para o [desafio do componente de card de visuali
 
 ### 🚀 Link Deploy
 
-- Deploy na versel: []() 🌍
+- Deploy na versel: [https://nft-preview-card-component-main-tawny-delta.vercel.app](https://nft-preview-card-component-main-tawny-delta.vercel.app) 🌍
 
 ## 🛠️ Meu processo
 
